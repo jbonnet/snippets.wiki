@@ -42,7 +42,7 @@
 * no submit button: just _escape_ from a text-box for the change to be saved
 
 **References:**
-1. "How to Implement Auto-Save in your Web App":http://codetunnel.io/how-to-implement-autosave-in-your-web-app/;
+1. [How to Implement Auto-Save in your Web App](http://codetunnel.io/how-to-implement-autosave-in-your-web-app/);
 
 # Presenting
 
