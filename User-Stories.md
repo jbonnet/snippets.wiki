@@ -8,11 +8,11 @@
 
 ## Tag properties
 
-* [[tags]]: some may have values, e.g., @created_on:2017-04-23@ and @updated_on:2017-04-23@
-    * alternatively, consider @created_on_2017-04-23@ and @updated_on_2017-04-23@
+* [[tags]]: some may have values, e.g., `created_on:2017-04-23` and `updated_on:2017-04-23`
+    * alternatively, consider `created_on_2017-04-23` and `updated_on_2017-04-23`
         * this is explosive
         * how easy will it be to search these tags?
-    * other examples: @started_at_<time>@, @paused_at_<time>@, @resumed_at_<time>@, @finished_at_<time>@
+    * other examples: `started_at_<time>`, `paused_at_<time>`, `resumed_at_<time>`, `finished_at_<time>`
 
 ## Automatic tags
 
