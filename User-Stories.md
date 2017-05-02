@@ -9,32 +9,31 @@
 ## Tag properties
 
 * [[tags]]: some may have values, e.g., @created_on:2017-04-23@ and @updated_on:2017-04-23@
-** alternatively, consider @created_on_2017-04-23@ and @updated_on_2017-04-23@
-*** this is explosive
-*** how easy will it be to search these tags?
-** other examples: @started_at_<time>@, @paused_at_<time>@, @resumed_at_<time>@, @finished_at_<time>@
+    * alternatively, consider @created_on_2017-04-23@ and @updated_on_2017-04-23@
+        * this is explosive
+        * how easy will it be to search these tags?
+    * other examples: @started_at_<time>@, @paused_at_<time>@, @resumed_at_<time>@, @finished_at_<time>@
 
 ## Automatic tags
 
-** these @created_on@ and @updated_on@ may be created (suggested) automatically
+* these @created_on@ and @updated_on@ may be created (suggested) automatically
 
 # Editing
 
 ## Single snippet
 
-*As a* snippet editor, *I want* ..., *so that* ...
+**As a** snippet editor, **I want** ..., **so that** ...
 
-
-** *Title:*
-** *Body:*
-** *Tags:*
+* **Title:**
+* **Body:**
+* **Tags:**
 
 ## Hash Tags
 
 *As a* snippet editor, *I want* to write @#hashtags@ on the text, which get automatically converted into the snippet's tag, *so that* I can be quicker writing.
 
-*Notes:*
-# @#hashtags@ on the text can get clumsy...
+**Notes:**
+1. @#hashtags@ on the text can get clumsy...
 
 ## Automatic saving
 
