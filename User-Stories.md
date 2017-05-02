@@ -37,7 +37,7 @@
 
 ## Automatic saving
 
-*As a* snippet editor, *I want* changes to snippets to be automatically saved, *so that* time is saved.
+**As a** snippet editor, **I want** changes to snippets to be automatically saved, **so that** time is saved.
 
 * no submit button: just _escape_ from a text-box for the change to be saved
 
