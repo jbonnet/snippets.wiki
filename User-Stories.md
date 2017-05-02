@@ -66,5 +66,5 @@
 1. ...
 
 *References:*
-1. "10 jQuery Tagging and Tag Clouds":https://www.sitepoint.com/10-jquery-tagging-tag-clouds/;
-1. "Create World Clouds in Javascript":https://github.com/jasondavies/d3-cloud;
+1. [10 jQuery Tagging and Tag Clouds](https://www.sitepoint.com/10-jquery-tagging-tag-clouds/);
+1. [Create World Clouds in Javascript](https://github.com/jasondavies/d3-cloud);
