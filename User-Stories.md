@@ -14,6 +14,9 @@
         * how easy will it be to search these tags?
     * other examples: `started_at_<time>`, `paused_at_<time>`, `resumed_at_<time>`, `finished_at_<time>`
 
+### Alternatives
+Entries with just the text (e.g., `08:31`) and the `started_at` tag (and also possibly the `created_on_2017-04-23` tag).
+
 ## Automatic tags
 
 * these `created_on` and `updated_on` may be created (suggested) automatically
@@ -68,3 +71,6 @@
 **References:**
 1. [10 jQuery Tagging and Tag Clouds](https://www.sitepoint.com/10-jquery-tagging-tag-clouds/);
 1. [Create World Clouds in Javascript](https://github.com/jasondavies/d3-cloud);
+
+# API
+**As a** snippet user, **I want** to be able to access all data through an API, **so that** I can implement other apps.
