@@ -2,4 +2,6 @@
 > noun
 > a small piece or brief extract: snippets of information about the war.
 
-* [[User Stories]]
+* [[User Stories]];
+* [[Mocks]];
+* [[Ideas]];
