@@ -72,5 +72,13 @@ Entries with just the text (e.g., `08:31`) and the `started_at` tag (and also po
 1. [10 jQuery Tagging and Tag Clouds](https://www.sitepoint.com/10-jquery-tagging-tag-clouds/);
 1. [Create World Clouds in Javascript](https://github.com/jasondavies/d3-cloud);
 
+# KPIs
+
+**As a** snippet author, **I want** to see a a bunch of KPIs about the app, **so that** I can easily see how I have been performing.
+
+Example KPIs could be:
+1. Number of new snippets per day;
+1. Number of updated snippets per day;
+
 # API
 **As a** snippet user, **I want** to be able to access all data through an API, **so that** I can implement other apps.
