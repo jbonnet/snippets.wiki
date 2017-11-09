@@ -1,4 +1,4 @@
-This is (https://github.com/jbonnet/snippets/issues/1)[issue #1]:
+This is https://github.com/jbonnet/snippets/issues/1[issue #1]:
 
 ----
 Snippets have a title (optional), a body (mandatory), an id (automatically created and incremented), a created_at date and an updated_at date (both automatically defined).
