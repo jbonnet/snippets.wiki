@@ -1,17 +1,20 @@
-This is "issue #1":https://github.com/jbonnet/snippets/issues/1:
+This is (https://github.com/jbonnet/snippets/issues/1)[issue #1]:
 
-bq. Snippets have a title (optional), a body (mandatory), an id (automatically created and incremented), a created_at date and an updated_at date (both automatically defined).
+----
+Snippets have a title (optional), a body (mandatory), an id (automatically created and incremented), a created_at date and an updated_at date (both automatically defined).
+----
 
-h1. Create a table
 
-<pre>
+## Create a table
+
+```sh
 $ RACK_ENV=development bundle exec rake db:create_migration NAME=add_status
 db/migrate/20171107143630_add_snippet.rb
-</pre>
+```
 
-Edit the @db/migrate/20171107143630_add_snippet.rb@ file, adding the following:
+Edit the `db/migrate/20171107143630_add_snippet.rb` file, adding the following:
 
-<pre>
+```ruby
 class AddSnippet < ActiveRecord::Migration[5.1]
   def change
     create_table :snippets do |t|
@@ -21,11 +24,11 @@ class AddSnippet < ActiveRecord::Migration[5.1]
     end
   end
 end
-</pre>
+```
 
-Make sure @config/database.yml@ is set:
+Make sure `config/database.yml` is set:
 
-<pre>
+```yaml
 development: &common_settings
   adapter: sqlite3
   encoding: unicode
@@ -38,36 +41,36 @@ test:
 production:
   <<: *common_settings
   database: db/snippet_production.sqlite3
-</pre>
+```
 
 Create the database by running:
 
-<pre>
+```sh
 $ RACK_ENV=development bundle exec rake db:create
 Created database 'db/snippet_development.sqlite3'
 Created database 'db/snippet_test.sqlite3'
-</pre>
+```
 
 Migrate it by doing:
 
-<pre>
+```sh
 $ RACK_ENV=development bundle exec rake db:migrate
 == 20171107143630 AddSnippet: migrating =======================================
 -- create_table(:snippets)
    -> 0.0020s
 == 20171107143630 AddSnippet: migrated (0.0021s) ==============================
-</pre>
+```
 
 Verify it with 
 
-<pre>
+```sh
 $ sqlite3 db/snippet_development.sqlite3 
-</pre>
+```
 
 
-h2. Model tests
+## Model tests
 
-@spec/spec_helper.rb@:
+`spec/spec_helper.rb`:
 
 <pre>
 require 'rack/test'
