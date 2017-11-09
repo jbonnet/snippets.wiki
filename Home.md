@@ -4,4 +4,5 @@
 
 * [[User Stories]];
 * [[Mocks]];
+* [[Implemented features]];
 * [[Ideas]];
