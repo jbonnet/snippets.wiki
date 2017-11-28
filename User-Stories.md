@@ -5,6 +5,24 @@
 ## Searching tags
 
 # Tagging
+## Tag a snippet
+**As a** snippet writer, **I want** to be able to tag my snippets, **so that** I can find them later.
+
+Tagging may be implemented with `#hashtags`, which can be added/removed from the snippet's text while being eddited. For example:
+```
+This an example of a tagged snippet, created on 2017-11-28
+#Tag
+```
+This snippet would be saved as
+```
+This an example of a tagged snippet, created on 2017-11-28
+```
+with the following associated tags: `Tag` (explicitely in the text) and `2017-11-28` (implicit).
+When edited again, the edited text would look something like the following:
+```
+This an example of a tagged snippet, created on 2017-11-28
+#Tag #2017-11-28
+```
 
 ## Tag properties
 
