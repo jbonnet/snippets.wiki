@@ -51,7 +51,7 @@ Entries with just the text (e.g., `08:31`) and the `started_at` tag (and also po
 
 ## Hash Tags
 
-**As a** snippet editor, **I want** to write `#hashtags@` on the text, which get automatically converted into the snippet's tag, **so that** I can be quicker writing.
+**As a** snippet editor, **I want** to write `#hashtags` on the text, which get automatically converted into the snippet's tag, **so that** I can be quicker writing.
 
 **Notes:**
 1. `#hashtags` on the text can get clumsy...
